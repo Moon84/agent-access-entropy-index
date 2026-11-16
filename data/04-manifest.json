@@ -1,7 +1,7 @@
 {
   "name": "agent-access-entropy-index",
   "version": "0.1.0",
-  "generated_at": "2026-11-09",
+  "generated_at": "2026-11-16",
   "primary_data": "data/01-index.sqlite",
   "tables": [
     "data_sources",
@@ -22,8 +22,8 @@
   },
   "files": {
     "data/01-index.sqlite": {
-      "bytes": 1245184,
-      "sha256": "ab284c2f59162ce08e96bc6b2de29caabe9d970bef3fcb5cce004556d2f9fd96"
+      "bytes": 1249280,
+      "sha256": "a0b371e0580191e69aa6c27baba0db4df1acf4377cce9a5e284fa3d89b84f7c9"
     },
     "data/01-data-sources.zh-CN.csv": {
       "bytes": 111191,
@@ -34,12 +34,12 @@
       "sha256": "d9741753b4153cba715236b89b6ffb55d5b45a15a40e512355677925950ed5b2"
     },
     "data/02-tracked-entities.zh-CN.csv": {
-      "bytes": 75002,
-      "sha256": "70a3e131f6ec131862de1bc3dff311d17d1e4f075beb5bb9a8269fd4d0adcd9d"
+      "bytes": 75037,
+      "sha256": "b7fea3b82d82145310a74301974434d4dab35b931ff1f6457c8f0012579f4e69"
     },
     "data/02-tracked-entities.en.csv": {
-      "bytes": 85535,
-      "sha256": "a657f8458f21a8bd12eb042c95bda336d2e1a24f67f1de42cc7ee2f829f94eb4"
+      "bytes": 85570,
+      "sha256": "c50ebf82d786e7244670314be1fcc1e7664ec58d3f16a22cdac52273eccca249"
     },
     "data/03-schema.csv": {
       "bytes": 6151,
