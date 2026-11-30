@@ -1,7 +1,7 @@
 {
   "name": "agent-access-entropy-index",
   "version": "0.1.0",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "primary_data": "data/01-index.sqlite",
   "tables": [
     "data_sources",
@@ -23,7 +23,7 @@
   "files": {
     "data/01-index.sqlite": {
       "bytes": 1249280,
-      "sha256": "fa55424105230ae416fe953f09c4ee22f31ac1d8c6d94523702bb847a2056fb0"
+      "sha256": "a253812639b1f7e2645a074e126348eaa75cd0401dab5f56aa894c5093fc70d1"
     },
     "data/01-data-sources.zh-CN.csv": {
       "bytes": 111191,
@@ -34,12 +34,12 @@
       "sha256": "d9741753b4153cba715236b89b6ffb55d5b45a15a40e512355677925950ed5b2"
     },
     "data/02-tracked-entities.zh-CN.csv": {
-      "bytes": 75033,
-      "sha256": "7e92cffc8a37a3d6c1f384c8b5f24066987014c84d6d211da16d789a204f29a5"
+      "bytes": 75032,
+      "sha256": "a37c4c5e64115c0a00b639d9262b763fb1b48316137a5a07486af560010f8e1e"
     },
     "data/02-tracked-entities.en.csv": {
-      "bytes": 85566,
-      "sha256": "a9a909742c0fa9d86d3df40654aeecfe13e0ac18738f68c5bd39dd1659043c30"
+      "bytes": 85565,
+      "sha256": "9f965492066c2f69a4ca28c94058c67ffc24617c012047c78297053572e35610"
     },
     "data/03-schema.csv": {
       "bytes": 6151,
